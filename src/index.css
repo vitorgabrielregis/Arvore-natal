@@ -144,7 +144,7 @@ button:focus-visible { outline: 2px solid #f3cc70; outline-offset: 4px; }
 .app-shell::after { border-color: rgba(116,88,55,.12); }
 .ambient-glow { opacity: .08; }
 .gift-experience { border-color: #e5d8c1; background: linear-gradient(180deg, rgba(255,255,255,.58), transparent 36%), #f7f1e6; box-shadow: 0 28px 70px rgba(95,72,45,.14), inset 0 0 0 1px rgba(255,255,255,.65); }
-.gift-experience { background-image: linear-gradient(rgba(247,241,230,.86), rgba(247,241,230,.86)), url('/images/foto-fundo.jpeg'); background-position: center; background-size: cover; background-repeat: no-repeat; }
+.gift-experience { background-image: linear-gradient(rgba(247,241,230,.86), rgba(247,241,230,.86)), url('/Arvore-natal/images/foto-fundo.jpeg'); background-position: center; background-size: cover; background-repeat: no-repeat; }
 .gift-experience::before { background: rgba(255,255,255,.6); }
 .topbar { color: #51483d; }
 .topbar { justify-content: center; }
@@ -190,7 +190,7 @@ button:focus-visible { outline: 2px solid #f3cc70; outline-offset: 4px; }
 .envelope-photos img { position: absolute; left: 0; width: 48px; height: 57px; padding: 4px; border: 1px dashed #bca981; background: #fffaf0; object-fit: cover; box-shadow: 0 2px 5px rgba(72,43,30,.2); transform: rotate(-7deg); }
 .envelope-photos img + img { right: 0; left: auto; transform: rotate(7deg); }
 .envelope-hint { right: 0; bottom: 7px; left: 0; color: #8d7860; font: 9px Arial,sans-serif; letter-spacing: .15em; text-transform: uppercase; }
-.open-letter { position: relative; min-height: 240px; padding: 20px 18px; border: 1px solid #e3d5bd; background-color: #faf6ed; background-image: linear-gradient(rgba(250,246,237,.86),rgba(250,246,237,.86)),url('/images/faculdade.jpeg'); background-position: center; background-size: cover; animation: letter-unfold .75s cubic-bezier(.2,.75,.25,1) both; transform-origin: top center; }
+.open-letter { position: relative; min-height: 240px; padding: 20px 18px; border: 1px solid #e3d5bd; background-color: #faf6ed; background-image: linear-gradient(rgba(250,246,237,.86),rgba(250,246,237,.86)),url('/Arvore-natal/images/faculdade.jpeg'); background-position: center; background-size: cover; animation: letter-unfold .75s cubic-bezier(.2,.75,.25,1) both; transform-origin: top center; }
 .open-letter .letter-body { margin: 0; color: #51433a; font-size: 16px; line-height: 32px; white-space: pre-wrap; }
 @keyframes letter-unfold { from { opacity: 0; transform: perspective(700px) rotateX(-72deg) scaleY(.65); } to { opacity: 1; transform: perspective(700px) rotateX(0) scaleY(1); } }
 @media (prefers-reduced-motion: reduce) { .star-button, .letter-star-icon { animation: none; } .open-letter { animation-duration: .01ms; } }
